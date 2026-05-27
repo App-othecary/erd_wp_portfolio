@@ -1,0 +1,56 @@
+<?php   
+function erdportfolio_files() {
+    wp_enqueue_script('glidejs', get_theme_file_uri('/build/index.js'), array('jquery'), '1.0', true);
+    wp_enqueue_style('erdportfolio_main_styles', get_theme_file_uri('/build/style-index.css'));
+    wp_enqueue_style('erdportfolio_extra_styles', get_theme_file_uri('/build/index.css'));
+    wp_enqueue_style('font-awesome', '//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css');   
+    wp_enqueue_style('custom-google-fonts', '//fonts.googleapis.com/css?family=Ysabeau+Infant:100,300,400,400i,700,700i|Ysabeau:300,300i,400,400i,700,700i');
+}
+add_action('wp_enqueue_scripts', 'erdportfolio_files');
+
+function erdportfolio_features() {
+    register_nav_menus(array(
+        'headerMenuLocation' => 'Header Menu Location'
+    ));
+    add_theme_support('title-tag');
+    add_theme_support('post-thumbnails');
+}
+add_action('after_setup_theme', 'erdportfolio_features');
+
+function be_menu_item_classes( $classes, $item, $args ) {
+ 
+  if( 'headerMenuLocation' !== $args->theme_location )
+    return $classes;
+ 
+  if( ( get_post_type() == 'post' && 'blog' == $item->title))
+    $classes[] = 'current-menu-item';
+     
+  return array_unique( $classes );
+}
+add_filter( 'nav_menu_css_class', 'be_menu_item_classes', 10, 3 );
+
+function erdportfolio_adjust_queries($query) {
+    if (!is_admin() AND is_post_type_archive('project') AND $query->is_main_query()) {
+        $query->set('posts_per_page', -1);
+        $query->set('orderby', 'title');
+        $query->set('order', 'ASC');
+    }
+
+    if (!is_admin() AND is_post_type_archive('event') AND $query->is_main_query()) {
+        $today = date('Ymd');
+        $query->set('meta_key', 'event_date');
+        $query->set('orderby', 'meta_value_num');
+        $query->set('order', 'ASC');
+        $query->set('meta_query', array(
+            array(
+                'key' => 'event_date',
+                'compare' => '>=',
+                'value' => $today,
+            )
+        ));
+    }
+}
+
+add_action('pre_get_posts', 'erdportfolio_adjust_queries');
+
+?>
