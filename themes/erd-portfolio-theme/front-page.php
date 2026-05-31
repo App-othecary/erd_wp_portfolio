@@ -5,7 +5,7 @@
       <div class="page-banner__content container t-center c-white">
         <h1 class="headline headline--large">Welcome</h1>
         <h2 class="headline headline--medium">to my personal page</h2>
-        <h3 class="headline headline--small">Have a look around, you might find something you like  </h3>
+        <h3 class="headline headline--small">Have a look around</h3>
         <a href="<?php echo get_post_type_archive_link('project'); ?>" class="btn btn--large btn--blue">See all projects</a>
       </div>
     </div>
