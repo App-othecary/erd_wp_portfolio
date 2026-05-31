@@ -113,6 +113,14 @@
 
 /* Techstack card styles */
 .techstack-carousel {
+  padding-top: 40px;
+  padding-bottom: 24px;
+
+  @include atMedium {
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+
   .glide__slide {
     display: flex;
     justify-content: center;

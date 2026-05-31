@@ -1129,6 +1129,16 @@ body.login {
 }
 
 /* Techstack card styles */
+.techstack-carousel {
+  padding-top: 40px;
+  padding-bottom: 24px;
+}
+@media (min-width: 960px) {
+  .techstack-carousel {
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+}
 .techstack-carousel .glide__slide {
   display: flex;
   justify-content: center;
