@@ -12,14 +12,19 @@ class HeroSlider {
         dotHTML += `<button class="slider__bullet glide__bullet" data-glide-dir="=${i}"></button>`
       }
 
-      // Add the dots HTML to the DOM
-      document.querySelector(".glide__bullets").insertAdjacentHTML("beforeend", dotHTML)
+      // Add the dots HTML to the DOM for the techstack carousel only
+      document.querySelector(".techstack-carousel .glide__bullets").insertAdjacentHTML("beforeend", dotHTML)
 
-      // Actually initialize the glide / slider script
-      var glide = new Glide(".hero-slider", {
+      // Initialize the techstack carousel with responsive card counts
+      var glide = new Glide(".techstack-carousel .glide", {
         type: "carousel",
-        perView: 1,
-        autoplay: 3000
+        perView: 4,
+        gap: 30,
+        autoplay: 3000,
+        breakpoints: {
+          1024: { perView: 3 },
+          768: { perView: 1 }
+        }
       })
 
       glide.mount()
