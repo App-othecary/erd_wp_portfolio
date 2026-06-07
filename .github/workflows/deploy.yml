@@ -33,7 +33,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: sftp
           port: ${{ secrets.FTP_PORT }}
-          local-dir: ${{ secrets.DEPLOY_LOCAL_DIR }}
+          local-dir: ./
           server-dir: ${{ secrets.DEPLOY_REMOTE_DIR }}
           
 
