@@ -35,7 +35,7 @@ jobs:
           port: ${{ secrets.FTP_PORT }}
           local-dir: ${{ secrets.DEPLOY_LOCAL_DIR }}
           server-dir: ${{ secrets.DEPLOY_REMOTE_DIR }}
-          git-ftp-args: --insecure
+          
 
       - name: Success message
         run: echo "Deployment to ${{ secrets.FTP_HOST }} complete"
