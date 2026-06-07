@@ -2,13 +2,10 @@ name: Deploy to Xneelo via FTP
 
 on:
   push:
-    branches:
-      - master
-  workflow_dispatch: {}
+    branches: [master]
 
 jobs:
   ftp-deploy:
-    name: Upload to FTP/SFTP server
     runs-on: ubuntu-latest
 
     steps:
