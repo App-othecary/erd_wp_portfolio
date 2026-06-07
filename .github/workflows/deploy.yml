@@ -31,7 +31,7 @@ jobs:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: sftp
+          protocol: ftp
           port: ${{ secrets.FTP_PORT }}
           local-dir: ./
           server-dir: ${{ secrets.DEPLOY_REMOTE_DIR }}
