@@ -1,22 +1,33 @@
 {
-  "name": "fictional-university-theme",
+  "name": "erd-pro-theme",
   "version": "1.0.0",
-  "description": "",
+  "description": "Emily Reynders Portfolio WordPress Theme",
   "main": "index.js",
   "scripts": {
     "build": "wp-scripts build",
     "start": "wp-scripts start",
     "dev": "wp-scripts start",
-    "devFast": "wp-scripts start",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "wp-scripts test-unit-js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "wordpress",
+    "theme",
+    "portfolio"
+  ],
+  "author": "Emily Reynders",
+  "license": "GPL-2.0-or-later",
   "dependencies": {
-    "@glidejs/glide": "^3.4.1",
-    "@wordpress/scripts": "*",
-    "axios": "^0.21.1",
-    "normalize.css": "^8.0.1"
+    "@glidejs/glide": "^3.7.1",
+    "axios": "^1.17.0",
+    "modern-normalize": "^3.0.1"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^19.2.4"
+  },
+  "overrides": {
+    "puppeteer-core": "^23.4.0",
+    "lighthouse": "^12.2.1",
+    "ws": "^8.18.0",
+    "sass-loader": "^16.0.1"
   }
 }

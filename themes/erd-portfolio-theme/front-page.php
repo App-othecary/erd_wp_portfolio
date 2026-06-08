@@ -70,7 +70,11 @@
       </div>
     </div>
 
+    <?php erdportfolio_render_projects_carousel(); ?>
+
     <?php erdportfolio_render_techstack_carousel(); ?>
+
+ 
 
 <?php
 get_footer();
