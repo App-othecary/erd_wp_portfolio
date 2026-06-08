@@ -28,13 +28,13 @@ jobs:
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@4.3.0
         with:
-          server: ${{ secrets.FTP_HOST }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: sftp
-          port: ${{ secrets.FTP_PORT }}
-          local-dir: ${{ secrets.DEPLOY_LOCAL_DIR }}
-          server-dir: ${{ secrets.DEPLOY_REMOTE_DIR }}
+          server: ${{ www.emilyreynders.co.za }}
+          username: ${{ emilygxmyv }}
+          password: ${{jY7GmmPwy@dhL%j}}
+          protocol: ftp
+          port: ${{ 21}}
+          local-dir: ${{emily-reynders-designs/app/public/wp-content/themes/erd-portfolio-theme }}
+          server-dir: ${{/public_html/wp-content/themes/erd-portfolio-theme}}
           git-ftp-args: --insecure
 
       - name: Success message
