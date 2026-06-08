@@ -1,0 +1,33 @@
+{
+  "name": "erd-pro-theme",
+  "version": "1.0.0",
+  "description": "Emily Reynders Portfolio WordPress Theme",
+  "main": "index.js",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "dev": "wp-scripts start",
+    "test": "wp-scripts test-unit-js"
+  },
+  "keywords": [
+    "wordpress",
+    "theme",
+    "portfolio"
+  ],
+  "author": "Emily Reynders",
+  "license": "GPL-2.0-or-later",
+  "dependencies": {
+    "@glidejs/glide": "^3.7.1",
+    "axios": "^1.17.0",
+    "modern-normalize": "^3.0.1"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^19.2.4"
+  },
+  "overrides": {
+    "puppeteer-core": "^23.4.0",
+    "lighthouse": "^12.2.1",
+    "ws": "^8.18.0",
+    "sass-loader": "^16.0.1"
+  }
+}

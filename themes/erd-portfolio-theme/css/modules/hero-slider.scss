@@ -128,17 +128,19 @@
 
   .techstack-card {
     background: #fff;
-    border: 1px solid rgba(0,0,0,0.08);
+    border: 1px solid rgba(0, 0, 0, 0.08);
     border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
     overflow: hidden;
-    transition: box-shadow 200ms ease, transform 200ms ease;
+    transition:
+      box-shadow 200ms ease,
+      transform 200ms ease;
     width: calc(100% - 20px);
     max-width: 320px;
   }
 
   .techstack-card:hover {
-    box-shadow: 0 18px 36px rgba(0,0,0,0.14);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.14);
     transform: translateY(-6px);
   }
 
@@ -172,7 +174,7 @@
   .techstack-card__description {
     margin: 0;
     color: #555;
-    font-size: .95rem;
+    font-size: 0.95rem;
     line-height: 1.4;
   }
 
@@ -182,5 +184,79 @@
     font-weight: 600;
     margin-left: 6px;
   }
+}
 
+/* Projects carousel card styles */
+.projects-carousel {
+  padding-top: 40px;
+  padding-bottom: 24px;
+
+  @include atMedium {
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+
+  .glide__slide {
+    display: flex;
+    justify-content: center;
+  }
+
+  .project-card {
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition:
+      box-shadow 200ms ease,
+      transform 200ms ease;
+    width: calc(100% - 20px);
+    max-width: 320px;
+  }
+
+  .project-card:hover {
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.14);
+    transform: translateY(-6px);
+  }
+
+  .project-card__link {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+  }
+
+  .project-card__image {
+    height: 160px;
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .project-card__image--placeholder {
+    background-color: #f4f4f4;
+  }
+
+  .project-card__body {
+    padding: 16px;
+  }
+
+  .project-card__title {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    line-height: 1.2;
+    color: #111;
+  }
+
+  .project-card__description {
+    margin: 0;
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  .project-card__readmore {
+    color: #1e73be;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 6px;
+  }
 }
