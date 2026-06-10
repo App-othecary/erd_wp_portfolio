@@ -2,13 +2,10 @@ name: Deploy to Xneelo via FTP
 
 on:
   push:
-    branches:
-      - master
-  workflow_dispatch: {}
+    branches: [master]
 
 jobs:
   ftp-deploy:
-    name: Upload to FTP/SFTP server
     runs-on: ubuntu-latest
 
     steps:
@@ -31,11 +28,11 @@ jobs:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: sftp
+          protocol: ftp
           port: ${{ secrets.FTP_PORT }}
-          local-dir: ${{ secrets.DEPLOY_LOCAL_DIR }}
+          local-dir: ./
           server-dir: ${{ secrets.DEPLOY_REMOTE_DIR }}
-          git-ftp-args: --insecure
+          
 
       - name: Success message
         run: echo "Deployment to ${{ secrets.FTP_HOST }} complete"
