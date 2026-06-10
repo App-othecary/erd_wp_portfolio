@@ -33,9 +33,8 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           port: 21
-          local-dir: ./
-          server-dir: /public_html/wp-content/themes/erd-portfolio-theme
-
+          local-dir: public/wp-content/
+          server-dir: /public_html/wp-content/
       - name: Success message
         run: echo "Deployment to ${{ secrets.FTP_HOST }} complete"
 

@@ -3,6 +3,9 @@ node_modules
 upgrade
 upgrade-temp-backup
 ai1wm-backups
-/wp-content/index.php
+.DS_Store
 /index.php
+themes/index.php
 /plugins/index.php
+plugins/all-in-one-wp-migration/storage
+themes/erd-portfolio-theme/node_modules

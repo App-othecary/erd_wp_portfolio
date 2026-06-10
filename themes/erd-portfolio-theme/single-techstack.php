@@ -3,11 +3,7 @@ get_header();
 
 while(have_posts()) {
   the_post();
-  pageBanner(array(
-    'title' => get_the_title(),
-    'subtitle' => get_field('page_banner_subtitle'),
-    'image' => get_field('page_banner_background_image')
-  )); 
+  pageBanner();
   ?>  
     <div class="container container--narrow page-section">
         <div class="metabox metabox--position-up metabox--with-home-link">
