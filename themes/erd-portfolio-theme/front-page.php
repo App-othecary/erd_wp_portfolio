@@ -10,6 +10,8 @@
       </div>
     </div>
 
+<?php erdportfolio_render_projects_carousel(); ?>
+
     <div class="full-width-split group">
       <div class="full-width-split__one">
         <div class="full-width-split__inner">
@@ -70,7 +72,7 @@
       </div>
     </div>
 
-    <?php erdportfolio_render_projects_carousel(); ?>
+    
 
     <?php erdportfolio_render_techstack_carousel(); ?>
 
