@@ -1206,7 +1206,7 @@ body.login {
   justify-content: center;
 }
 .projects-carousel .project-card {
-  background: var(--kBackgroundBase);
+  background: var(--kBackgroundProjects);
   border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: 12px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
