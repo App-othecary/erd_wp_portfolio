@@ -1,0 +1,52 @@
+/* Design Tokens - Color Constants */
+:root {
+  --kPrimary: #0D3B66;
+  --kPrimaryHover: #0A2E4F;
+
+  --kSecondary: #F95738;
+  --kSecondaryHover: #DD3F21;
+
+  --kAccent: #EE964B;
+  --kAccentHover: #EA6C00;
+
+  --kHighlight: #F4D35E;
+  --kHighlightHover: #EFC000;
+
+  --kBackgroundBase: #FFFFFF;
+  --kBackgroundMuted: #FAF0CA;
+  --kBackgroundSoft: #F4F4F4;
+  --kBackgroundElevated: #EDEDED;
+  --kBackgroundInteractive: #DEDEDE;
+  --kBackgroundTechstack: #E3E4cd;
+
+  --kTextPrimary: #333333;
+  --kTextSecondary: #666666;
+  --kTextMuted: #999999;
+  --kTextInverse: #FFFFFF;
+
+  --kBorderSubtle: #DDDDDD;
+  --kBorderDefault: #CCCCCC;
+  --kBorderSoft: #DEDEDE;
+
+  --kSuccess: #1E73BE;
+  --kWarning: #F4D35E;
+  --kDanger: #C32929;
+  --kDestructive: #FF0000;
+
+  --kOverlayDark: rgba(0,0,0,0.68);
+  --kOverlayLight: rgba(255,255,255,0.96);
+  --kOverlayPrimary: rgba(12,56,97,0.89);
+
+  --kShadowLight: rgba(0,0,0,0.06);
+  --kShadowMedium: rgba(0,0,0,0.14);
+  --kShadowStrong: rgba(0,0,0,0.25);
+
+  --kFacebookBrand: #4862A3;
+  --kTwitterBrand: #55ACEE;
+  --kYoutubeBrand: #CC1E1F;
+  --kLinkedinBrand: #0077B5;
+  --kInstagramBrand: #D8226B;
+
+  --kTransparent: transparent;
+  --kBlack: #000000;
+}
