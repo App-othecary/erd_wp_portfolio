@@ -1,8 +1,9 @@
 <?php get_header(); ?>
 <?php require_once get_theme_file_path('/techstack-card-builder.php'); ?>
  <div class="page-banner">
-      <div class="page-banner__bg-image" style="background-image: url(<?php echo get_theme_file_uri('/images/erd-hero.png') ?>)"></div>
-      <div class="page-banner__content container t-center c-white">
+      <div class="front-page-banner__fp-bg-image" style="background-image: url(<?php echo get_theme_file_uri('./images/erd-hero.png') ?>)"></div>
+      
+      <div class="front-page-banner__content container t-center c-white">
         <h1 class="headline headline--large">Welcome</h1>
         <h2 class="headline headline--medium">to my personal page</h2>
         <h3 class="headline headline--small">Have a look around</h3>
