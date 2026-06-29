@@ -1,9 +1,0 @@
-Jun 09 2026 03:39:21
-{"Number":2,"Message":"rename(C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\\wp-content\\plugins\\all-in-one-wp-migration\\storage\\0igbhyc0mu6i\\emily-reynders-designs-local-20260609-031243-01ssnhb5t408.wpress,C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\/wp-content\\ai1wm-backups\\emily-reynders-designs-local-20260609-031243-01ssnhb5t408.wpress): The process cannot access the file because it is being used by another process (code: 32)","File":"C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\\wp-content\\plugins\\all-in-one-wp-migration\\lib\\model\\export\\class-ai1wm-export-download.php","Line":52}
-
-Jun 09 2026 03:39:21
-{"Number":2,"Message":"unlink(C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\\wp-content\\plugins\\all-in-one-wp-migration\\storage\\0igbhyc0mu6i\\emily-reynders-designs-local-20260609-031243-01ssnhb5t408.wpress): Resource temporarily unavailable","File":"C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\\wp-content\\plugins\\all-in-one-wp-migration\\lib\\vendor\\servmask\\filesystem\\class-ai1wm-directory.php","Line":68}
-
-Jun 09 2026 03:39:21
-{"Number":2,"Message":"rmdir(C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\\wp-content\\plugins\\all-in-one-wp-migration\\storage\\0igbhyc0mu6i): Directory not empty","File":"C:\\Users\\Rey\\Local Sites\\emily-reynders-designs\\app\\public\\wp-content\\plugins\\all-in-one-wp-migration\\lib\\vendor\\servmask\\filesystem\\class-ai1wm-directory.php","Line":74}
-

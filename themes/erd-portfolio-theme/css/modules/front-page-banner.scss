@@ -1,12 +1,19 @@
 .front-page-banner {
-  background-color: var(--kBackgroundBase);
-  padding: 120px 0 40px 0;
-  position: relative;
-  height: 400px;
-  @include atSmall {
-    padding: 130px 0 60px 0;
-  }
+  // background-color: var(--kBackgroundBase);
+  // padding: 120px 0 40px 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  // @include atSmall {
+  //   padding: 130px 0 60px 0;
+  // }
 
+   min-height: 400px;
+   overflow: hidden;
+   
   &__content {
     position: relative;
     z-index: 2;
@@ -24,15 +31,23 @@
   }
 
   &__fp-bg-image {
-    opacity: 0.33;
-    background-size: cover;
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
+     width: 100%;
     height: 100%;
-    aspect-ratio: 16/9;
+    background-size: cover;
+    background-position: center center;
+    // opacity: 0.33;
+    // position: absolute;
+    // top: 0;
+    // bottom: 0;
+    // left: 0;
+     z-index: 0;
+    
+    // aspect-ratio: 16/9;
+  }
+    &__content {
+    position: relative; // Ensures text stays on top
+    z-index: 1;
+    // ... your other styles
   }
 
   &__intro {

@@ -79,7 +79,7 @@
   &--large {
     font-size: 1.3rem;
     padding: 16px 34px;
-    border-radius: 1px;
+    border-radius:5px;
     @include atSmall {
       font-size: 1.9rem;
     }
