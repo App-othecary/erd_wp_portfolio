@@ -12,6 +12,7 @@
     </div>
 
 <?php erdportfolio_render_projects_carousel(); ?>
+  <?php erdportfolio_render_techstack_carousel(); ?>
 
     <div class="full-width-split group">
       <div class="full-width-split__one">
@@ -75,8 +76,7 @@
 
     
 
-    <?php erdportfolio_render_techstack_carousel(); ?>
-
+  
  
 
 <?php
