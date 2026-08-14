@@ -202,7 +202,6 @@
   }
 
   .project-card {
-    background: #fff;
     border: 1px solid rgba(0, 0, 0, 0.08);
     border-radius: 12px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
@@ -211,7 +210,7 @@
       box-shadow 200ms ease,
       transform 200ms ease;
     width: calc(100% - 20px);
-    max-width: 320px;
+    max-width: 400px;
   }
 
   .project-card:hover {
@@ -226,7 +225,7 @@
   }
 
   .project-card__image {
-    height: 160px;
+    height: 220px;
     background-size: cover;
     background-position: center center;
   }
